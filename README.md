@@ -1,6 +1,6 @@
 <div align="center">
 
-# Naufel Aurnob
+# Naufel Rahman
 
 **Machine learning engineer and software developer**
 
